@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjeev · Fullstack & AI Developer</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background -->
+    <div class="ambient-light">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo text-gradient">Sanjeev</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="darkModeBtn" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <span class="section-subtitle">Hello, I'm Sanjeev</span>
+                <h1>Crafting Digital Experiences with <span class="text-gradient">MERN Stack & AI</span></h1>
+                <p>I'm a Fullstack Developer based in Tamil Nadu, India. I build accessible, pixel‑perfect, and performant web applications infused with AI capabilities.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Let's Connect</a>
+                    <a href="#projects" class="btn btn-outline">View Work</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-img-container">
+                    <div class="hero-glow"></div>
+                    <img src="assets/image-1.jpg" alt="Sanjeev" class="hero-img" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&auto=format'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">About Me</span>
+                <h2 class="section-title">Passion for <span class="text-gradient">Innovation</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content-box reveal">
+                    <h3 class="about-heading">Who I Am</h3>
+                    <p class="about-paragraph">I am a passionate Fullstack Developer with a strong foundation in modern web technologies. While I'm at the beginning of my professional journey, I bring fresh energy, curiosity, and a strong commitment to building responsive, user-friendly interfaces.</p>
+                    <p class="about-paragraph">I've worked on several personal and academic projects demonstrating my ability to turn ideas into functional, visually appealing websites. My focus is on clean code, performance optimization, and creating seamless user experiences.</p>
+                    <div class="stats-container">
+                        <div class="stat-item"><h4 class="stat-number">5+</h4><p class="stat-label">Projects</p></div>
+                        <div class="stat-item"><h4 class="stat-number">100%</h4><p class="stat-label">Satisfaction</p></div>
+                        <div class="stat-item"><h4 class="stat-number">2+</h4><p class="stat-label">Years</p></div>
+                    </div>
+                </div>
+                <div class="skills-container reveal">
+                    <h3 class="skills-heading">Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-width="85"><div class="skill-header"><span class="skill-name">MERN Stack</span><span class="skill-percentage">85%</span></div><div class="skill-progress"><div class="skill-progress-fill" style="width:0%"></div></div></div>
+                        <div class="skill-card" data-width="80"><div class="skill-header"><span class="skill-name">JavaScript</span><span class="skill-percentage">80%</span></div><div class="skill-progress"><div class="skill-progress-fill" style="width:0%"></div></div></div>
+                        <div class="skill-card" data-width="85"><div class="skill-header"><span class="skill-name">React & Node</span><span class="skill-percentage">85%</span></div><div class="skill-progress"><div class="skill-progress-fill" style="width:0%"></div></div></div>
+                        <div class="skill-card" data-width="90"><div class="skill-header"><span class="skill-name">HTML/CSS</span><span class="skill-percentage">90%</span></div><div class="skill-progress"><div class="skill-progress-fill" style="width:0%"></div></div></div>
+                        <div class="skill-card" data-width="75"><div class="skill-header"><span class="skill-name">MongoDB/MySQL</span><span class="skill-percentage">75%</span></div><div class="skill-progress"><div class="skill-progress-fill" style="width:0%"></div></div></div>
+                        <div class="skill-card" data-width="88"><div class="skill-header"><span class="skill-name">Web Design</span><span class="skill-percentage">88%</span></div><div class="skill-progress"><div class="skill-progress-fill" style="width:0%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (expanded) -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">What I Do</span>
+                <h2 class="section-title">My <span class="text-gradient">Services</span></h2>
+                <p class="section-subtitle-text">Specialized services tailored to bring your digital vision to life.</p>
+            </div>
+            <div class="services-grid-new">
+                <!-- 1. Custom Website Development -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-card-title">Custom Website Development</h3>
+                    <p class="service-card-desc">Tailored solutions built from scratch.</p>
+                    <ul class="service-features">
+                        <li>Responsive Design</li>
+                        <li>SEO Optimized</li>
+                    </ul>
+                </div>
+
+                <!-- 2. MERN Stack Development -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="service-card-title">MERN Stack Development</h3>
+                    <p class="service-card-desc">Full‑stack apps with MongoDB, Express, React, Node.</p>
+                    <ul class="service-features">
+                        <li>Scalable</li>
+                        <li>API Design</li>
+                    </ul>
+                </div>
+
+                <!-- 3. Responsive Design -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-card-title">Responsive Design</h3>
+                    <p class="service-card-desc">Looks perfect on any device.</p>
+                    <ul class="service-features">
+                        <li>Mobile First</li>
+                        <li>Cross Browser</li>
+                    </ul>
+                </div>
+
+                <!-- 4. Business Websites -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="service-card-title">Business Websites</h3>
+                    <p class="service-card-desc">Professional corporate sites.</p>
+                    <ul class="service-features">
+                        <li>Lead Generation</li>
+                        <li>Branding</li>
+                    </ul>
+                </div>
+
+                <!-- 5. AI/ML/DL Integration -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-card-title">AI/ML/DL Integration</h3>
+                    <p class="service-card-desc">Intelligent features: predictions, recommendations, computer vision.</p>
+                    <ul class="service-features">
+                        <li>TensorFlow.js / PyTorch</li>
+                        <li>Data pipelines</li>
+                        <li>Model deployment</li>
+                    </ul>
+                </div>
+
+                <!-- 6. AI Tools & Automation -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="service-card-title">AI Tools & Automation</h3>
+                    <p class="service-card-desc">Leverage LLMs, chatbots, and workflow automation.</p>
+                    <ul class="service-features">
+                        <li>OpenAI / LangChain</li>
+                        <li>Custom assistants</li>
+                        <li>Process automation</li>
+                    </ul>
+                </div>
+
+                <!-- 7. Portfolio Websites (extra) -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="service-card-title">Portfolio Websites</h3>
+                    <p class="service-card-desc">Showcase your work & skills.</p>
+                    <ul class="service-features">
+                        <li>Project Showcase</li>
+                        <li>Case Studies</li>
+                    </ul>
+                </div>
+
+                <!-- 8. E‑Commerce -->
+                <div class="service-card-new reveal">
+                    <div class="service-icon-new">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="service-card-title">E‑Commerce</h3>
+                    <p class="service-card-desc">Online stores, payment ready.</p>
+                    <ul class="service-features">
+                        <li>Payment Gateway</li>
+                        <li>Inventory</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">My Work</span>
+                <h2 class="section-title">Latest <span class="text-gradient">Projects</span></h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal">
+                    <img src="assets/hostelmanagement2.png" alt="Project 1" class="portfolio-img" onerror="this.src='https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop'">
+                    <div class="portfolio-overlay"><h3>Commercial Platform</h3><p>React, Node, Mongo</p></div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="assets/hostelmanagement.png" alt="Project 2" class="portfolio-img" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop'">
+                    <div class="portfolio-overlay"><h3>Admin Dashboard</h3><p>MERN Stack</p></div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="assets/TravellApp.png" alt="Project 3" class="portfolio-img" onerror="this.src='https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&h=400&fit=crop'">
+                    <div class="portfolio-overlay"><h3>SaaS Landing</h3><p>HTML, CSS, JS</p></div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#" class="btn btn-outline" onclick="window.open('https://github.com/zayanxx', '_blank')">View GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Let's Work <span class="text-gradient">Together</span></h2>
+            </div>
+            <div class="contact-wrapper reveal">
+                <div class="contact-left">
+                    <h3 style="margin-bottom:20px;">Contact Info</h3>
+                    <p style="color:var(--text-secondary); margin-bottom:40px;">Have a project in mind? Let's discuss.</p>
+                    <div class="contact-info-item">
+                        <div class="contact-icon-box"><i class="fas fa-envelope"></i></div>
+                        <div><h4>Email</h4><p style="color:var(--text-secondary);">sanjayknowss@gmail.com</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon-box"><i class="fas fa-phone-alt"></i></div>
+                        <div><h4>Phone</h4><p style="color:var(--text-secondary);">+91 97900 68659</p></div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div><h4>Location</h4><p style="color:var(--text-secondary);">Coimbatore, TN</p></div>
+                    </div>
+                </div>
+                <form class="contact-right" id="contactForm">
+                    <div class="form-group"><label>Name</label><input type="text" class="form-input" placeholder="Your Name" required></div>
+                    <div class="form-group"><label>Email</label><input type="email" class="form-input" placeholder="Your Email" required></div>
+                    <div class="form-group"><label>Message</label><textarea rows="5" class="form-textarea" placeholder="Your Message" required></textarea></div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><h2 class="text-gradient">Sanjeev.</h2><p style="color:var(--text-secondary);">Building the future of the web.</p></div>
+                <div class="footer-links"><h4>Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li></ul></div>
+                <div class="footer-links"><h4>Social</h4><ul><li><a href="https://github.com/zayanxx" target="_blank"><i class="fab fa-github"></i> GitHub</a></li><li><a href="https://www.linkedin.com/in/sanjeev-p-b9b3721b3" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li><li><a href="mailto:sanjayknowss@gmail.com"><i class="fas fa-envelope"></i> Email</a></li></ul></div>
+            </div>
+            <div class="copyright">&copy; 2025 Sanjeev. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
